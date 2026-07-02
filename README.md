@@ -87,12 +87,6 @@ const url = "YOUR_URL_HERE";
 
 Replace it with your application URL followed by `/chatbot`.
 
-Example:
-
-```javascript
-
-```
-
 For example:
 
 ```javascript
